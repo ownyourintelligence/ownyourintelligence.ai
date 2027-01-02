@@ -21,7 +21,7 @@ src/
   styles/           Tailwind CSS v4 entry point and editorial prose styles
 public/
   _headers          Cloudflare security headers (enforcing CSP, HSTS, Referrer-Policy)
-  _redirects        Permanent 301 redirects for /whitepaper and /white-paper.pdf
+  _redirects        Permanent 301 redirects for /whitepaper, /white-paper.pdf, and /governed-rsi
   ga-init.js        External GA4 bootstrap loaded only on production release builds
   favicon.svg       Site icon
   images/           Static image assets referenced by content pages
@@ -66,6 +66,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for a step-by-step guide that works direc
 - **New essay:** Add a Markdown file under `src/content/essays/<slug>.md` referencing an author slug from `src/data/authors.json`, and open a pull request.
 - **New paper:** Add a Markdown file under `src/content/papers/<slug>.md` with an `https://` `externalUrl`, and open a pull request.
 - **White paper redirect:** `/whitepaper`, `/whitepaper/`, `/whitepaper/print`, `/whitepaper/print/`, and `/white-paper.pdf` permanently redirect to the latest public GitHub Release PDF in [`openteams-ai/inthub-whitepaper`](https://github.com/openteams-ai/inthub-whitepaper).
+- **Governed RSI paper redirect:** `/governed-rsi`, `/governed-rsi/`, and `/governed-rsi.pdf` permanently redirect to the latest public GitHub Release PDF in [`athurdekoos/governed-rsi-verification`](https://github.com/athurdekoos/governed-rsi-verification).
 
 ## Deployment and previews
 
