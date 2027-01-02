@@ -78,4 +78,16 @@ describe('preserved whitepaper redirects (public/_redirects)', () => {
       });
     }
   });
+
+  it('permanently redirects Governed RSI paper routes to the canonical public GitHub Release PDF', () => {
+    const map = new Map(rules.map(([src, dest, code]) => [src, { dest, code }]));
+    const governedRsiPdfUrl =
+      'https://github.com/athurdekoos/governed-rsi-verification/releases/latest/download/governed_rsi.pdf';
+    for (const route of ['/governed-rsi', '/governed-rsi/', '/governed-rsi.pdf']) {
+      expect(map.get(route)).toEqual({
+        dest: governedRsiPdfUrl,
+        code: '301',
+      });
+    }
+  });
 });

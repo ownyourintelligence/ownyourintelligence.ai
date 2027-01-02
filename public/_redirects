@@ -5,3 +5,9 @@
 /whitepaper/print https://github.com/openteams-ai/inthub-whitepaper/releases/latest/download/Intelligence_Hub_Whitepaper.pdf 301
 /whitepaper/print/ https://github.com/openteams-ai/inthub-whitepaper/releases/latest/download/Intelligence_Hub_Whitepaper.pdf 301
 /white-paper.pdf https://github.com/openteams-ai/inthub-whitepaper/releases/latest/download/Intelligence_Hub_Whitepaper.pdf 301
+
+# Vanity redirects for the Governed Recursive Self-Improvement paper.
+# Targets the canonical public GitHub Release asset in athurdekoos/governed-rsi-verification.
+/governed-rsi https://github.com/athurdekoos/governed-rsi-verification/releases/latest/download/governed_rsi.pdf 301
+/governed-rsi/ https://github.com/athurdekoos/governed-rsi-verification/releases/latest/download/governed_rsi.pdf 301
+/governed-rsi.pdf https://github.com/athurdekoos/governed-rsi-verification/releases/latest/download/governed_rsi.pdf 301
